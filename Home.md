@@ -37,7 +37,7 @@ Drawings can be found here (TODO)
 [![Creative Commons License](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/CC-BY-NC-SA.png)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 Copyright © 2021 Lucas Borboleta
 
-Mikjersi (the rules of a strategy game for two players as well as the associated drawings/photos/prototypes) is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit [creative commons](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+Mikjersi (the rules of a strategy game for two players and also the associated drawings, photos or prototypes) is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit [creative commons](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Permissions beyond the scope of this license may be available at lucas.borboleta@free.fr
 
