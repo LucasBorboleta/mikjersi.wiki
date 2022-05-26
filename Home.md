@@ -56,7 +56,7 @@ Here are several (no exhaustive) ways to contribute:
 - Publishing the game !
 - Etc.
 
-Do not hesitate to contact me if you want to contribute !
+Do not hesitate to contact [me](#CContact)if you want to contribute !
 
 # License
 
