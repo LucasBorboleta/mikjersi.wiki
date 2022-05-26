@@ -34,7 +34,7 @@ Drawings can be found here (TODO)
 
 # License
 
-Mikjersi is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit [creativecommons](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+Mikjersi is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit [creative commons](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Permissions beyond the scope of this license may be available at lucas.borboleta@free.fr
 
