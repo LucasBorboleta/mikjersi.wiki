@@ -7,7 +7,9 @@ Welcome to the Mikjersi wiki!
 4. [How to play against AI](#How-to-play-against-AI)
 5. [How to get a copy](#How-to-get-a-copy)
 6. [How to Do It Yourself](#How-to-Do-It-Yourself)
-7. [License](#License)
+7. [How to contribute](#How-to-contribute)
+8. [License](#License)
+9. [Contact](#CContact)
 
 # What is Mikjersi?
 
@@ -41,6 +43,21 @@ So if you want to play Mikjersi using a physical copy then you have to make it y
 Drawings, instructions and options for making yourself your own physical copy of Mikjersi can be found 
 [here](https://github.com/LucasBorboleta/mikjersi/wiki/DIY).
 
+# How to contribute
+
+Here are several (no exhaustive) ways to contribute:
+- Testing the rules.
+- Reporting and commenting your own games (see the notation system in the PDF rulebook).
+- Organizing tournaments.
+- Fixing or improving the web site.
+- Proposing alternate graphics for the cubes.
+- Implementing the game on the web platform [Board Game Arena](https://boardgamearena.com/)
+- Coding AI better or faster than [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu), or running using JavaScript.
+- Publishing the game !
+- Etc.
+
+Do not hesitate to contact me if you want to contribute !
+
 # License
 
 [![Creative Commons License](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/CC-BY-NC-SA.png)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
@@ -49,4 +66,8 @@ Copyright © 2021 Lucas Borboleta
 Mikjersi (the rules of a strategy game for two players and also the associated drawings, photos or prototypes) is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit [creative commons](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Permissions beyond the scope of this license may be available at lucas.borboleta@free.fr
+
+# Contact
+
+Email me at lucas.borboleta@free.fr
 
