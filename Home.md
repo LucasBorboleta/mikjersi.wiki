@@ -5,7 +5,7 @@ Welcome to the Mikjersi wiki!
 2. [How to learn](#How-to-learn)
 3. [How to play online](#How-to-play-online)
 4. [How to get a copy](#How-to-get-a-copy)
-5. [DIY](#DIY)
+5. [How to Do It Yourself](#How-to-Do-It-Yourself)
 6. [License](#License)
 
 # What is Mikjersi?
@@ -28,9 +28,9 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 Until now, no publisher has get interested into this project. 
 
-So if you want to play Mikjersi using a physical copy then you have to make it yourself ; see [DIY](#DIY) section.
+So if you want to play Mikjersi using a physical copy then you have to make it yourself ; see [DIY](#How-to-Do-It-Yourself) section.
 
-# DIY
+# How to Do It Yourself
 
 Drawings, instructions and options for making yourself your own physical copy of Mikjersi can be found 
 [here](https://github.com/LucasBorboleta/mikjersi/wiki/DIY).
