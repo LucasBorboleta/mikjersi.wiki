@@ -28,7 +28,7 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 # How to play against AI
 
-You can install a Python program on your desktop. See the [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) sister project.
+You can install a Python program on your desktop. See the install instructions from the [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) sister project.
 
 # How to get a copy
 
