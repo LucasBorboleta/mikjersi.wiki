@@ -32,7 +32,8 @@ So if you want to play Mikjersi using a physical copy then you have to make it y
 
 # DIY
 
-Instructions and drawings for making yourself your own physical copy of Mikjersi can be found here.
+Instructions and drawings for making yourself your own physical copy of Mikjersi can be found 
+[here](https://github.com/LucasBorboleta/mikjersi/wiki/DIY).
 
 # License
 
