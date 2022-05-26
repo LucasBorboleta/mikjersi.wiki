@@ -28,7 +28,7 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 Until now, no publisher has get interested into this project. 
 
-But if you want to play Mikjersi usign a physical copy then you have to make it yourself ; see [DIY](#DIY)
+So if you want to play Mikjersi using a physical copy then you have to make it yourself ; see [DIY](#DIY) section.
 
 # DIY
 
