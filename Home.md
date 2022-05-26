@@ -2,8 +2,38 @@
 Welcome to the Mikjersi wiki!
 
 1. [What is Mikjersi?](#What-is-Mikjersi)
-2. How to learn
-3. How to play
+2. [How to learn](#How-to-learn)
+3. [How to play online](#How-to-play-online)
+4. [How to get a copy](#How-to-get-a-copy)
+5. [DIY](#DIY)
+6. [License)(#License)
 
 # What is Mikjersi?
-Mkijersi is ...
+
+Abstract boardgame / Number of players: 2 / Age limit: 8 years / Playing time: 10 to 20 minutes
+
+In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, which confront each other in their roles of rock, paper, scissors, fool, wise man, king and mountain, with the aim of winning their king or blocking the opposing king. Mikjersi is a micro-variant of the game Jersi. Pronounce /mik-jer-ssi/ in [lojban](https://www.lojban.org/).
+
+# How to learn
+
+- PDF rulebooks are available in [English](https://github.com/LucasBorboleta/mikjersi/blob/main/Mikjersi-the-rules.pdf) and [French](https://github.com/LucasBorboleta/mikjersi/blob/main/Mikjersi-les-regles.pdf).
+- This video in [French](https://www.youtube.com/watch?v=KQ0I7X2S9E4) provides a complete explaination of the rules. Overview during the first 8 minutes. 
+- This video in [French](https://www.youtube.com/watch?v=Hj6UqsDTmx0) shows a quick match against a weak AI.
+
+# How to play online
+
+- Mikjersi can be tested on Tabletopia from this [play zone](https://tabletopia.com/games/mikjersi-unpisd/play-now).
+
+# How to get a copy
+
+Until now, no publisher has get interested into this project. So if you want to play Mikjersi usign a physical copy then you have to make it yourself ; see [DIY](#DIY)
+
+# DIY
+
+Drawings can be found here (TODO)
+
+# License
+
+Mikjersi is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit [http://creativecommons.org/licenses/by-nc-sa/4.0/].
+Permissions beyond the scope of this license may be available at lucas.borboleta@free.fr
+
