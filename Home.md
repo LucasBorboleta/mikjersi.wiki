@@ -35,7 +35,7 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 You can install a Python program on your desktop. See the install instructions from the [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) sister project.
 
-The program [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) can also be used to check actions, to review actions and to get the game's notation. Hereafter is an example of a game: 
+The program [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) can also be used to check actions, to review actions and to get the game's notation. Hereafter is an example of a notated game: 
 ```
    1 a5-a4=b4              2 e5-e4=c4         
    3 b4=b2-b1              4 w:c2             
