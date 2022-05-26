@@ -22,6 +22,15 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 - PDF rulebooks are available in [English](https://github.com/LucasBorboleta/mikjersi/blob/main/Mikjersi-the-rules.pdf) and [French](https://github.com/LucasBorboleta/mikjersi/blob/main/Mikjersi-les-regles.pdf).
 - This video in [French](https://www.youtube.com/watch?v=KQ0I7X2S9E4) provides a complete explaination of the rules. Just watch the first 8 minutes for an overview.
 - This video in [French](https://www.youtube.com/watch?v=Hj6UqsDTmx0) shows a quick match against a weak AI.
+- To vary the pleasures have a look at these variants
+
+To vary the pleasures, The following variants, can be tried :
+> - Random setting of white, with symmetric setting of black (the cube 
+> type on white's right is also the cube type on black's right);
+> - Set each cube in turn ; that is the match starts with a setting phase.
+> In any case, the mountain and the wise man are set in the reserve.
+
+
 
 # How to play online
 
