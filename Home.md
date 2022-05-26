@@ -6,7 +6,7 @@ Welcome to the Mikjersi wiki!
 3. [How to play online](#How-to-play-online)
 4. [How to get a copy](#How-to-get-a-copy)
 5. [DIY](#DIY)
-6. [License)(#License)
+6. [License BY-NC-SA)(#License-BY-NC-SA)
 
 # What is Mikjersi?
 
@@ -32,7 +32,7 @@ Until now, no publisher has get interested into this project. So if you want to 
 
 Drawings can be found here (TODO)
 
-# License
+# License BY-NC-SA
 
 [![Creative Commons License](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/CC-BY-NC-SA.png)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 Copyright © 2021 Lucas Borboleta
