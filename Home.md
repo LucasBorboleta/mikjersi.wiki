@@ -30,7 +30,7 @@ Until now, no publisher has get interested into this project. So if you want to 
 
 # DIY
 
-Drawings can be found here (TODO)
+Instructions and drawings for making yourself your own physical copy of Mikjersi can be found here.
 
 # License
 
