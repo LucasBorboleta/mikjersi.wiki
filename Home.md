@@ -4,7 +4,7 @@ Welcome to the Mikjersi wiki!
 1. [What is Mikjersi?](#What-is-Mikjersi)
 2. [How to learn](#How-to-learn)
 3. [How to play online](#How-to-play-online)
-4. [How to play against AI](#How-to-play-against-AI)
+4. [How to play against some AI](#How-to-play-against-some-AI)
 5. [How to get a copy](#How-to-get-a-copy)
 6. [How to Do It Yourself](#How-to-Do-It-Yourself)
 7. [How to contribute](#How-to-contribute)
@@ -31,7 +31,7 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 - Having Mikjersi available on [Board Game Arena](https://boardgamearena.com/) is also a medium-term objective.
 
-# How to play against AI
+# How to play against some AI
 
 You can install a Python program on your desktop. See the install instructions from the [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) sister project.
 
@@ -67,7 +67,7 @@ Drawings, instructions and options for making yourself your own physical copy of
 
 # How to contribute
 
-Here are several (no exhaustive) ways to contribute:
+Here are several (no exhaustive) domains you could contribute to:
 - Testing the rules.
 - Reporting and commenting your own games (see the notation system in the PDF rulebook).
 - Organizing tournaments.
