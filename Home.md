@@ -73,7 +73,6 @@ Here are several (no exhaustive) ways to contribute:
 - Proposing alternate graphics for the cubes.
 - Implementing the game on the web platform [Board Game Arena](https://boardgamearena.com/)
 - Coding AI better or faster than [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu), or running using JavaScript.
-- Publishing the game !
 - Etc.
 
 Do not hesitate to contact [me](#Contact) if you want to contribute !
