@@ -4,9 +4,10 @@ Welcome to the Mikjersi wiki!
 1. [What is Mikjersi?](#What-is-Mikjersi)
 2. [How to learn](#How-to-learn)
 3. [How to play online](#How-to-play-online)
-4. [How to get a copy](#How-to-get-a-copy)
-5. [How to Do It Yourself](#How-to-Do-It-Yourself)
-6. [License](#License)
+4. [How to play against AI](#How-to-play-against-AI)
+5. [How to get a copy](#How-to-get-a-copy)
+6. [How to Do It Yourself](#How-to-Do-It-Yourself)
+7. [License](#License)
 
 # What is Mikjersi?
 
@@ -24,6 +25,10 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 - Mikjersi can be tested on Tabletopia from this [play zone](https://tabletopia.com/games/mikjersi-unpisd/play-now).
 ![](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/Tabletopia-1.jpg)
+
+# How to play against AI
+
+You can install a Python program on your desktop. See the [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) sister project.
 
 # How to get a copy
 
