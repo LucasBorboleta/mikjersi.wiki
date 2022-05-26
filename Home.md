@@ -6,7 +6,7 @@ Welcome to the Mikjersi wiki!
 3. [How to play online](#How-to-play-online)
 4. [How to get a copy](#How-to-get-a-copy)
 5. [DIY](#DIY)
-6. [License)(#License)
+6. [License](#License)
 
 # What is Mikjersi?
 
