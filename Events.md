@@ -1,3 +1,2 @@
-Here are foreseen events.
-
-TODO
+Here are some foreseen events:
+nothing yet ...
