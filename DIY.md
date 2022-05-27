@@ -1,8 +1,17 @@
 # How to Do It Yourself
 
-- TODO: add drawing of each type of cube in various format.
-- TODO: add Word and PDF files ready to be printed for all cubes of 2 cm each.
-- TODO: add drawing of the board.
-- TODO: mention the option of "feutres et règle de traçage".
-- TODO: mention various possible sizes of cubes.
-- TODO: mention ratio "1 square size" == "2 * cube size".
+## General advices
+- Recommended cube size : either 2 cm or 1.6 cm.
+- Recommended cell size on the board : 2 times the cube size.
+
+## Method 1
+Print the following set prepared for cube of size 2 cm:
+- A4 page for the board.
+- A4 page for the cubes.
+- Buy wooden cubes of size 2 cm and already painted : 7 whites and 7 blacks.
+- Cut the shapes from the A4 page of cubes and glue them on each face of the wooden cubes.
+
+## Method 2
+- Instead of glueing shapes of cube faces, draw the shapes with the help of a drawing template ruler.
+- Since white felt pen is merely "white paint pen" which tends to get erased, an alternate option is to
+  replace black cubes by red cubes and to mark its faces using a black felt pen.
