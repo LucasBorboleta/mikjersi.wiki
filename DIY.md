@@ -14,4 +14,4 @@ Print the following set prepared for cube of size 2 cm:
 ## Method 2
 - Instead of glueing shapes of cube faces, draw the shapes using a felt pen with the help of a drawing template ruler.
 - Since white felt pen is merely "white paint pen" which tends to get erased, an alternate option is to
-  replace black cubes by red cubes and to mark its faces using a black felt pen.
+  replace black cubes by red cubes and to mark their faces using a black felt pen.
