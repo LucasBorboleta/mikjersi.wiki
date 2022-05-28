@@ -12,7 +12,7 @@ The next DIY methods 1 and 2 have been applied for the ancestor project [Jersi](
 - If the next methods do not match your needs then you could try to reuse pictures and drawings (vectorial or not) from the following [file tree](https://github.com/LucasBorboleta/mikjersi/tree/main/pictures).
 
 ## Method 1
-- Print the following set prepared for cube of size 2 cm:
+- Using "strong paper" ("cartonnette" in French) print the following set prepared for cube of size 2 cm:
   - A4 page for the [board](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/diy/board.pdf).
   - A4 page for the [cubes](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/diy/cubes.pdf).
 - Buy wooden cubes of size 2 cm and already painted : 7 whites and 7 blacks.
