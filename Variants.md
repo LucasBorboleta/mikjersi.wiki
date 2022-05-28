@@ -3,6 +3,7 @@
 In any setting variant, the mountain and the wise man are set in the reserve.
 
 1. [S-Random setting](#S-Random-setting)
+2. [Free setting](Free-setting)
 
 ## S-Random setting
 
