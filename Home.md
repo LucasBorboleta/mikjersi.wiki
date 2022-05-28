@@ -75,7 +75,7 @@ Here are several non-exhaustive domains you could contribute to:
 - Fixing or improving the web site.
 - Proposing alternate graphics for the cubes.
 - Implementing the game on the web platform [Board Game Arena](https://boardgamearena.com/)
-- Coding AI better or faster than [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu), or running using JavaScript.
+- Coding AI better or faster than [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu), or running in a web-browser thanks to JavaScript.
 - Etc.
 
 Do not hesitate to contact [me](#Contact) if you want to contribute !
