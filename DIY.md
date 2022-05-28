@@ -15,7 +15,7 @@ The next DIY methods 1 and 2 have been applied for the ancestor project [Jersi](
 - Using "strong paper" ("cartonnette" in French) print the following set prepared for cube of size 2 cm:
   - A4 page for the [board](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/diy/board.pdf).
   - A4 page for the [cubes](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/diy/cubes.pdf).
-- Buy wooden painted cubes of size 2 cm : 7 whites and 7 blacks.
+- Buy wooden painted cubes of 2 cm size : 7 whites and 7 blacks.
 - Cut the shapes from the A4 page of cubes and glue them on each face of the wooden cubes.
 
 ## Method 2
