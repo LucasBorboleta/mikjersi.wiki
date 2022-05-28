@@ -1,6 +1,6 @@
 # Variants of the rules
 
-Hereafter a few varaints of Mikjersi are proposed:
+Hereafter a few variants of Mikjersi are proposed:
 
 1. [D-Random setting](#D-Random-setting)
 2. [Free setting](Free-setting)
