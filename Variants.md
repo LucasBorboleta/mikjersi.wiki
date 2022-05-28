@@ -1,6 +1,6 @@
 # Variants of the rules
 
-In any setting variant, the mountain and the wise man are set in the reserve.
+Hereafter a few varaints of Mikjersi are proposed:
 
 1. [S-Random setting](#S-Random-setting)
 2. [Free setting](Free-setting)
