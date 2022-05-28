@@ -2,7 +2,7 @@ Here are a few reported games.
 
 ## mikjersi-certu minimax-3 / Lucas Borboleta / 2022-0523-1249
 
-Black made an error with action 22th : the drop of rock did block the move of the white king toward the goal.
+Black made an error at action 22th : the drop of rock did block the move of the white king toward the goal.
 
 ```
    1 a5-a4=b4              2 e5-e4=c4         
