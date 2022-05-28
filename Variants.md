@@ -1,7 +1,19 @@
 # Variants of the rules
 
-To vary the pleasures, the following variants, can be tried:
-1. Random setting of white, with symmetric setting of black : the cube type on white's right is also the cube type on black's right.
-2. Set each cube in turn. This signifies that the match starts with a setting phase.
+In any setting variant, the mountain and the wise man are set in the reserve.
 
-In any variant, the mountain and the wise man are set in the reserve.
+1. [S-Random setting](#S-Random-setting)
+
+## S-Random setting
+
+- Both white and black set the mountain and the wise man in their reserve.
+- White puts his remaining cubes into a bag.
+- Until the bag is empty, white draws a cube from the bag and sets it in his starting row at the first free space from the left.
+- On his own starting line, black reproduces the white setting but respecting a symmetry : cube at left hand side of black has same type than cube at left hand side of white.
+
+## Free setting
+
+- Both white and black set the mountain and the wise man in their reserve.
+- White sets a chosen cube at a free space on his starting line. Black does the same.
+- White and black continue this turn by turn setting until their starting lines are full.
+
