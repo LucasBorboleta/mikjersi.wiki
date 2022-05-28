@@ -8,6 +8,7 @@
 - Recommended cube size : either 2 cm or 1.6 cm.
 - Recommended cell size on the board : 2 times the cube size.
 - If the next methods do not match your needs then you could try to reuse pictures and drawings (vectorial or not) from the following [file tree](https://github.com/LucasBorboleta/mikjersi/tree/main/pictures).
+- The two next methods have been applied for the sister project Jersi and the results can be watched [here](http://lucas.borboleta.blog.free.fr/public/JERSI/Board-April-2022/board-april-2022.html)
 
 ## Method 1
 Print the following set prepared for cube of size 2 cm:
