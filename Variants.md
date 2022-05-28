@@ -1,5 +1,3 @@
-# Variants of the rules
-
 Hereafter a few variants of Mikjersi are proposed:
 
 1. [D-Random setting](#D-Random-setting)
