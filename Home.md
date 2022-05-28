@@ -53,6 +53,7 @@ The program [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu) c
   27 a5-b5                28 e1-d1=b1         
   29 b5-b4                30 b1=a1  
 ```
+The rulebook explains the notation system.
 
 # How to get a copy
 
