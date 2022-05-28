@@ -2,15 +2,15 @@
 
 Hereafter a few varaints of Mikjersi are proposed:
 
-1. [S-Random setting](#S-Random-setting)
+1. [D-Random setting](#D-Random-setting)
 2. [Free setting](Free-setting)
 
-## S-Random setting
+## D-Random setting
 
 - Both white and black set their mountain and wise man in their reserve.
 - White puts his remaining cubes into a bag.
 - Until the bag is empty, white draws a cube from the bag and sets it in his starting row at the first free space from the left.
-- On his own starting line, black reproduces the white setting but respecting a symmetry : cube at left hand side of black has same type than cube at left hand side of white.
+- On his own starting line, black reproduces the white setting but respecting the **diagonal symmetry** : cube at left hand side of black has same type than cube at left hand side of white.
 
 ## Free setting
 
