@@ -68,7 +68,7 @@ Drawings, instructions and options for making yourself your own physical copy of
 
 # How to contribute
 
-Here are several (no exhaustive) domains you could contribute to:
+Here are several no exhaustive domains you could contribute to:
 - Testing the rules.
 - Reporting and commenting your own games (see the notation system in the PDF rulebook).
 - Organizing tournaments.
