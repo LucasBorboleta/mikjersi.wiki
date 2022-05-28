@@ -1,10 +1,10 @@
 # How to Do It Yourself
 
-1. [General advices](#General-advices)
+1. [Recommendations](#Recommendations)
 2. [Method 1](#Method-1)
 3. [Method 2](#Method-2)
 
-## General advices
+## Recommendations
 - Recommended cube size : either 2 cm or 1.6 cm.
 - Recommended cell size on the board : 2 times the cube size.
 - If the next methods do not match your needs then you could try to reuse pictures and drawings (vectorial or not) from the following [file tree](https://github.com/LucasBorboleta/mikjersi/tree/main/pictures).
