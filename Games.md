@@ -23,7 +23,7 @@ Black made an error at action 22th : the drop of rock did not block the move of 
 
 ## mikjersi-certu minimax-3 / Lucas Borboleta / 2022-0523-1304
 
-In this game variation, at his action 22th, black did drop his rock to block ahead the move of the white king toward the goal. This time black did win.
+In this variation og game 2022-0523-1249, at his action 22th, black did drop his rock to block ahead the move of the white king toward the goal. This time black did win.
 
 ```
    1 a5-a4=b4              2 e5-e4=c4         
