@@ -2,7 +2,7 @@ Here are a few reported games.
 
 ## mikjersi-certu minimax-3 / Lucas Borboleta / 2022-0523-1249
 
-Black made an error at action 22th : the drop of rock did not block the move of the white king toward the goal.
+Black made an error at action 22th : the drop of rock did not block the move of the white king toward the goal. Can be watched [here](https://youtu.be/tSxF1pXvlr4).
 
 ```
    1 a5-a4=b4              2 e5-e4=c4         
@@ -23,7 +23,7 @@ Black made an error at action 22th : the drop of rock did not block the move of 
 
 ## mikjersi-certu minimax-3 / Lucas Borboleta / 2022-0523-1304
 
-In this variation of the game 2022-0523-1249, at his action 22th, black did drop his rock to block ahead the move of the white king toward the goal. This way, black did win.
+In this variation of the game 2022-0523-1249, at his action 22th, black did drop his rock to block ahead the move of the white king toward the goal. This way, black did win. Can be watched [here](https://youtu.be/tSxF1pXvlr4) in its second part.
 
 ```
    1 a5-a4=b4              2 e5-e4=c4         
