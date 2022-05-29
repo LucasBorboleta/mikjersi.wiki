@@ -1,6 +1,6 @@
 # How to Do It Yourself
 
-The next DIY methods 1 and 2 have been applied for the ancestor project [Jersi](https://github.com/LucasBorboleta/jersi) and the results on the cubes can be watched [here](http://lucas.borboleta.blog.free.fr/public/JERSI/Board-April-2022/board-april-2022.html).
+The next DIY methods 1 and 2 have been applied for the ancestor project [Jersi](https://github.com/LucasBorboleta/jersi) and the results can be watched [here](http://lucas.borboleta.blog.free.fr/public/JERSI/Board-April-2022/board-april-2022.html).
 
 1. [Tips](#Tips)
 2. [Method 1](#Method-1)
