@@ -26,7 +26,7 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 # How to play online
 
-- Mikjersi can be tested on Tabletopia from this [play zone](https://tabletopia.com/games/mikjersi-unpisd/play-now). After a while, Mikjersi should be officialy available on Tabletopia.
+- You can play for free Mikjersi on [Tabletopia ](https://tabletopia.com/games/mikjersi).
 ![](https://github.com/LucasBorboleta/mikjersi/blob/main/pictures/Tabletopia-1.jpg)
 
 - Having Mikjersi available on [Board Game Arena](https://boardgamearena.com/) is also a medium-term objective.
