@@ -69,11 +69,11 @@ Drawings, instructions and options for making yourself your own physical copy of
 # How to contribute
 
 Here are several non-exhaustive domains you could contribute to:
-- Testing the rules.
 - Reporting and commenting your own games (see the notation system in the PDF rulebook).
 - Organizing tournaments.
 - Fixing or improving the web site.
 - Proposing alternate graphics for the cubes.
+- Suggesting variants of the rules.
 - Implementing the game on the web platform [Board Game Arena](https://boardgamearena.com/)
 - Coding an AI better or faster than [mikjersi-certu](https://github.com/LucasBorboleta/mikjersi-certu), or coding an AI that runs in a web-browser thanks to JavaScript.
 - Etc.
