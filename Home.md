@@ -21,7 +21,7 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 
 - PDF rulebooks are available in [English](https://github.com/LucasBorboleta/mikjersi/blob/main/Mikjersi-the-rules.pdf) and [French](https://github.com/LucasBorboleta/mikjersi/blob/main/Mikjersi-les-regles.pdf).
 - This video in [French](https://www.youtube.com/watch?v=KQ0I7X2S9E4) provides a complete explaination of the rules. Just watch the first 8 minutes for an overview.
-- This video in [French](https://www.youtube.com/watch?v=Hj6UqsDTmx0) shows a quick live match against a weak AI.
+- This video in [French](https://www.youtube.com/watch?v=Hj6UqsDTmx0) (with either French or English sub-titles) shows a quick live match against a weak AI.
 - To vary the pleasures have a look at these [variants](https://github.com/LucasBorboleta/mikjersi/wiki/Variants).
 
 # How to play online
