@@ -23,7 +23,7 @@ In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, whic
 - This [video](https://www.youtube.com/watch?v=KQ0I7X2S9E4) provides a complete explaination of the rules. Just watch the first 8 minutes for an overview.
 - This [video](https://www.youtube.com/watch?v=Hj6UqsDTmx0) shows a quick live match against a weak AI. 
 - This [video](https://www.youtube.com/watch?v=tSxF1pXvlr4) shows a recorded match against a stronger AI.
-- For these above mentionned videos, the subtitles are available for English and French.
+- The above mentionned videos are subtitled for English and French.
 - To vary the pleasures have a look at these [variants](https://github.com/LucasBorboleta/mikjersi/wiki/Variants).
 
 # How to play online
