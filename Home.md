@@ -15,7 +15,10 @@ Welcome to the Mikjersi wiki!
 
 Abstract boardgame / Number of players: 2 / Age limit: 8 years / Playing time: 10 to 20 minutes
 
-In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, which confront each other in their roles of rock, paper, scissors, fool, wise man, king and mountain, with the aim of winning their king or blocking the opposing king. Mikjersi is a micro-variant of the game [Jersi](https://github.com/LucasBorboleta/jersi). Pronounce /mik-jer-ssi/ in [lojban](https://www.lojban.org/).
+In Mikjersi, both players maneuver their cubes, alone or in dynamic stacks, which confront each other in their roles of rock, paper, scissors, fool, wise man, king and mountain, with the aim of winning their king or blocking the opposing king. 
+
+Mikjersi is a micro-variant of the game [Jersi](https://github.com/LucasBorboleta/jersi). Pronounce /mik-jer-ssi/ in [lojban](https://www.lojban.org/).
+Another variant is [Pijersi](https://github.com/LucasBorboleta/pijersi), which simplifies the rules in a different way.
 
 # How to learn
 
